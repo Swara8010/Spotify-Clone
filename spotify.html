@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify-Web Player: Music For Everyone</title>
+    <link rel="stylesheet" href="spotify.css">
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="icon" href="./logo.png">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+             
+             <div class="nav">
+                <div class="nav_option" style="opacity: 1;">
+                   <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                 <div class="nav_option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                 </div>
+                
+             </div>
+             <div class="library">
+                <div class="options">
+                    <div class="library_options nav_option">
+                    <img src="library_icon.png" alt="library icon">
+                    <a href="#">Your Library</a>
+                    </div>
+                    <div class="icons">
+                            <i class="fa-solid fa-plus"></i>
+                            <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                    <div class="library_box">
+                        <div class="box">
+                           <p class="box_p1"> Create Your First Playlist</p>
+                           <p class="box_p2"> It's easy, we'll help you</p>
+                           <button class="badge">Create Playlist</button>
+                        </div>
+                    </div>
+                    <div class="library_box">
+                        <div class="box">
+                           <p class="box_p1"> Let's find some podcast to follow</p>
+                           <p class="box_p2"> We'll keep you on new episodes </p>
+                           <button class="badge">Browse podcast</button>
+                        </div>
+                    </div>
+             </div>
+            </div>
+        <div class="main_content"> 
+                    <div class="sticky_nav">
+                        <div class="sticky_nav_icons">
+                        <img src="backward_icon.png" alt="backward">
+                        <img src="forward_icon.png" alt="forward" class="hide">
+                        </div>
+                        <div class="sticky_nav_options">
+                        <button class="badge nav_item hide" >Explore Premium</button>
+                       <button class="badge  nav_item dark_badge"> <i class="fa-solid fa-circle-down " style="margin-right: 5px;"></i>Install App</button>
+                       <i class="fa-regular fa-user  nav_item"></i>
+                        </div>
+                    </div>
+
+
+                    <!-- <div class="cards"> -->
+                        <h2>Recently Played</h2>
+                        <div class="cards_container">
+                            <div class="card">
+                                <img src="card1img.jpeg" alt="card1" class="card_img">
+                                <p class="card_title">Top 50-Global</p>
+                                <p class="card_info">Your Daily Updates Of the most played tracks</p>
+                            </div>
+                        </div>
+                    <!-- </div> -->
+<!-- Spotify original & exclusive podcasts -->
+                    <h2>Trending now near you</h2>
+                    <div class="cards_container">
+                             <div class="card">
+                                <img src="findingher.jpg" alt="card1" class="card_img">
+                                <p class="card_title">Finding Her</p>
+                                <p class="card_info">Song:Kushagra, Bharath & Saaheal</p>
+                            </div>
+
+                            <div class="card">
+                                <img src="card2img.jpeg" alt="card1" class="card_img">
+                                <p class="card_title">Mahiye Jinna Sohna</p>
+                                <p class="card_info">Song:Darshan Raval</p>
+                            </div>
+                            
+                            <div class="card">
+                                <img src="card3img.jpeg" alt="card1" class="card_img">
+                                <p class="card_title">Mere Pass Tum Ho</p>
+                                <p class="card_info">Song:Rahat Fateh Ali Khan</p>
+                            </div>
+                       
+                            <div class="card">
+                                <img src="card4img.jpeg" alt="card1" class="card_img">
+                                <p class="card_title">Naa Ready (From Leo)</p>
+                                <p class="card_info">Song:Vijay, Anirudh Ravichander & Asal Kolaar</p>
+                            </div>
+                        </div>
+                         <h2>Featured Charts</h2>
+                        <div class="cards_container">
+                            <div class="card">
+                                <img src="card5img.jpeg" alt="card1" class="card_img">
+                                <p class="card_title">Top Songs Global</p>
+                                <p class="card_info">Your weekly Updates Of the most played tracks</p>
+                            </div>
+                            <div class="card">
+                                <img src="card6img.jpeg" alt="card1" class="card_img">
+                                <p class="card_title">Top Songs India</p>
+                                <p class="card_info">Your weekly Updates Of the most played tracks</p>
+                            </div>
+                            <div class="card">
+                                <img src="card1img.jpeg" alt="card1" class="card_img">
+                                <p class="card_title">Top 50-Global</p>
+                                <p class="card_info">Your Daily Updates Of the most played tracks</p>
+                            </div>
+                        
+                             </div>
+                             
+
+                                  <div class="footer">
+                                         <div class="line"></div>
+                                        </div>
+                                        </div>
+        <div class="music_player">
+            <div class="album">
+                <img src="daylightsong.jpg" alt="daylight">
+                <div class="para_music_player">
+                <p class="para_1">Daylight</p>
+                <p class="para_2" >David Kushner</p>
+                </div>
+               
+                <div class="music_player_icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-window-maximize"></i>
+                </div>
+            </div>
+            <div class="player">
+                <div class="player_control">
+                    <img src="player_icon1.png" alt="plyer" class="player_control_icon">
+                    <img src="player_icon2.png" alt="two" class="player_control_icon">
+                    <img src="player_icon3.png" alt="three" class="player_control_icon" style="opacity: 1;height: 2rem;">
+                    <img src="player_icon4.png" alt="ffr" class="player_control_icon">
+                    <img src="player_icon5.png" alt="fve" class="player_control_icon">
+                </div>
+                <div class="playback_bar">
+                    <span class="curr_time">00:00</span>
+                    <input type="range" min="0" max="100" step="1" class="progress_bar">
+                     <span class="total_time">3:33</span>
+
+                </div>
+            </div>
+            <div class="controls">
+                <i class="fa-solid fa-play"></i>
+                <i class="fa-solid fa-microphone-lines"></i>
+                <i class="fa-solid fa-computer"></i>
+                
+                <label for="sound"><i class="fa-solid fa-volume-high"></i></label>    
+                <input type="range" id="sound" class="soun">     
+            </div>
+        </div>
+    </div>
+</body>
+</html>
